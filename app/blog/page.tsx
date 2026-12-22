@@ -1,0 +1,5 @@
+import Link from 'next/link';
+import { ArrowLeft, ArrowUpRight } from 'lucide-react';
+import { articles } from '@/lib/data';
+export const metadata={title:'Writing — Naveen Kumar'};
+export default function BlogPage(){return <main className="subpage"><Link href="/" className="back-link"><ArrowLeft size={15}/> Back home</Link><div className="subpage-heading"><span className="stat-kicker">WRITING / FIELD NOTES</span><h1>Ideas, notes<br/><span>and learnings.</span></h1><p>A collection of things I’ve built, learned, and thought about along the way.</p></div><div className="article-list blog-list">{articles.map(a=><Link href={`/blog/${a.slug}`} className="article-row" key={a.slug}><span className="article-date">{new Date(a.date+'T00:00:00').toLocaleDateString('en-US',{month:'short',year:'numeric'})}</span><div><h3>{a.title}</h3><p>{a.excerpt}</p><div className="tag-list">{a.tags.map(t=><span key={t}>{t}</span>)}</div></div><ArrowUpRight size={17}/></Link>)}</div><p className="fine-print">These are editable starter drafts, not claims of previously published work.</p></main>}

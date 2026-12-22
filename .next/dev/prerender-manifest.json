@@ -1,0 +1,20 @@
+{
+  "version": 4,
+  "routes": {
+    "/blog/building-a-deployment-platform": {},
+    "/blog/what-i-learned-building-a-multisig-wallet": {},
+    "/blog/learning-rust-as-a-typescript-developer": {}
+  },
+  "dynamicRoutes": {
+    "/blog/[slug]": {
+      "dataRoute": null,
+      "dataRouteRegex": null,
+      "fallback": null,
+      "fallbackRevalidate": false,
+      "fallbackSourceRoute": "/blog/[slug]",
+      "routeRegex": "^\\/blog\\/([^/]+?)(?:\\/)?$",
+      "allowHeader": []
+    }
+  },
+  "notFoundRoutes": []
+}
