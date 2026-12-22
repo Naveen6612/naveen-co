@@ -745,7 +745,7 @@ function Home() {
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
                         className: "contact-link",
-                        href: "kumarnaveen.nk2004@gmail.com",
+                        href: "mailto:kumarnaveen.nk2004@gmail.com",
                         children: [
                             "Get in touch ",
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$arrow$2d$up$2d$right$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__$3c$export__default__as__ArrowUpRight$3e$__["ArrowUpRight"], {
@@ -753,7 +753,7 @@ function Home() {
                             }, void 0, false, {
                                 fileName: "[project]/app/page.tsx",
                                 lineNumber: 41,
-                                columnNumber: 244
+                                columnNumber: 251
                             }, this)
                         ]
                     }, void 0, true, {
@@ -772,7 +772,7 @@ function Home() {
                             }, void 0, false, {
                                 fileName: "[project]/app/page.tsx",
                                 lineNumber: 41,
-                                columnNumber: 303
+                                columnNumber: 310
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
                                 href: "https://www.linkedin.com/in/naveen-kumar-60357b2a2/",
@@ -782,7 +782,7 @@ function Home() {
                             }, void 0, false, {
                                 fileName: "[project]/app/page.tsx",
                                 lineNumber: 41,
-                                columnNumber: 388
+                                columnNumber: 395
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
                                 href: "https://leetcode.com/naveen666",
@@ -792,13 +792,13 @@ function Home() {
                             }, void 0, false, {
                                 fileName: "[project]/app/page.tsx",
                                 lineNumber: 41,
-                                columnNumber: 497
+                                columnNumber: 504
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/app/page.tsx",
                         lineNumber: 41,
-                        columnNumber: 273
+                        columnNumber: 280
                     }, this)
                 ]
             }, void 0, true, {
@@ -845,19 +845,30 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$re
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$star$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__$3c$export__default__as__Star$3e$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/icons/star.js [app-rsc] (ecmascript) <export default as Star>");
 ;
 ;
+// Add or remove repository names here.
+// Use the exact names from GitHub.
+const FEATURED_REPOS = [
+    "vercel-clone",
+    "DCFUND",
+    "MultisigSafe",
+    "train-serving-skew",
+    "web3_wallet"
+];
 async function getRepos() {
     try {
-        const res = await fetch('https://api.github.com/users/Naveen6612/repos?sort=updated&per_page=6', {
+        const res = await fetch("https://api.github.com/users/Naveen6612/repos?per_page=100", {
             next: {
                 revalidate: 3600
             },
             headers: {
-                Accept: 'application/vnd.github+json'
+                Accept: "application/vnd.github+json"
             }
         });
         if (!res.ok) return [];
         const data = await res.json();
-        return data.filter((r)=>!r.fork).slice(0, 6);
+        // Only show repositories selected above,
+        // in the exact order specified above.
+        return FEATURED_REPOS.map((name)=>data.find((repo)=>repo.name === name)).filter((repo)=>repo !== undefined && !repo.fork);
     } catch  {
         return [];
     }
@@ -879,35 +890,35 @@ async function GithubRepos() {
                                 size: 17
                             }, void 0, false, {
                                 fileName: "[project]/components/github-repos.tsx",
-                                lineNumber: 6,
-                                columnNumber: 252
+                                lineNumber: 65,
+                                columnNumber: 15
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$external$2d$link$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__$3c$export__default__as__ExternalLink$3e$__["ExternalLink"], {
                                 size: 14
                             }, void 0, false, {
                                 fileName: "[project]/components/github-repos.tsx",
-                                lineNumber: 6,
-                                columnNumber: 271
+                                lineNumber: 66,
+                                columnNumber: 15
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/components/github-repos.tsx",
-                        lineNumber: 6,
-                        columnNumber: 226
+                        lineNumber: 64,
+                        columnNumber: 13
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
-                        children: repo.name.replaceAll('-', ' ')
+                        children: repo.name.replaceAll("-", " ")
                     }, void 0, false, {
                         fileName: "[project]/components/github-repos.tsx",
-                        lineNumber: 6,
-                        columnNumber: 302
+                        lineNumber: 69,
+                        columnNumber: 13
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                        children: repo.description || 'An open-source project by Naveen.'
+                        children: repo.description || "An open-source project by Naveen."
                     }, void 0, false, {
                         fileName: "[project]/components/github-repos.tsx",
-                        lineNumber: 6,
-                        columnNumber: 342
+                        lineNumber: 71,
+                        columnNumber: 13
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                         className: "repo-meta",
@@ -918,16 +929,16 @@ async function GithubRepos() {
                                         className: "language-dot"
                                     }, void 0, false, {
                                         fileName: "[project]/components/github-repos.tsx",
-                                        lineNumber: 6,
-                                        columnNumber: 453
+                                        lineNumber: 79,
+                                        columnNumber: 19
                                     }, this),
                                     " ",
                                     repo.language
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/components/github-repos.tsx",
-                                lineNumber: 6,
-                                columnNumber: 447
+                                lineNumber: 78,
+                                columnNumber: 17
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                 children: [
@@ -935,37 +946,37 @@ async function GithubRepos() {
                                         size: 13
                                     }, void 0, false, {
                                         fileName: "[project]/components/github-repos.tsx",
-                                        lineNumber: 6,
-                                        columnNumber: 512
+                                        lineNumber: 84,
+                                        columnNumber: 17
                                     }, this),
                                     " ",
                                     repo.stargazers_count
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/components/github-repos.tsx",
-                                lineNumber: 6,
-                                columnNumber: 506
+                                lineNumber: 83,
+                                columnNumber: 15
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/components/github-repos.tsx",
-                        lineNumber: 6,
-                        columnNumber: 404
+                        lineNumber: 76,
+                        columnNumber: 13
                     }, this)
                 ]
             }, repo.name, true, {
                 fileName: "[project]/components/github-repos.tsx",
-                lineNumber: 6,
-                columnNumber: 131
+                lineNumber: 57,
+                columnNumber: 11
             }, this)) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
             className: "api-fallback",
             children: [
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                    children: "GitHub repositories will appear here when the public API is available."
+                    children: "Featured repositories are currently unavailable."
                 }, void 0, false, {
                     fileName: "[project]/components/github-repos.tsx",
-                    lineNumber: 6,
-                    columnNumber: 602
+                    lineNumber: 91,
+                    columnNumber: 11
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
                     href: "https://github.com/Naveen6612",
@@ -974,19 +985,19 @@ async function GithubRepos() {
                     children: "Browse all repositories ↗"
                 }, void 0, false, {
                     fileName: "[project]/components/github-repos.tsx",
-                    lineNumber: 6,
-                    columnNumber: 679
+                    lineNumber: 92,
+                    columnNumber: 11
                 }, this)
             ]
         }, void 0, true, {
             fileName: "[project]/components/github-repos.tsx",
-            lineNumber: 6,
-            columnNumber: 572
+            lineNumber: 90,
+            columnNumber: 9
         }, this)
     }, void 0, false, {
         fileName: "[project]/components/github-repos.tsx",
-        lineNumber: 6,
-        columnNumber: 74
+        lineNumber: 54,
+        columnNumber: 5
     }, this);
 }
 }),"[project]/lib/data.ts [app-rsc] (ecmascript)",((__turbopack_context__) => {

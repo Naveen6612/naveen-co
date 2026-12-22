@@ -1,25 +1,25 @@
-{"timestamp":"00:00:00.479","source":"Server","level":"LOG","message":""}
-{"timestamp":"00:00:15.929","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
-{"timestamp":"00:00:16.088","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
-{"timestamp":"00:01:38.766","source":"Browser","level":"WARN","message":"Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior=\"smooth\"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior"}
-{"timestamp":"00:01:38.803","source":"Server","level":"WARN","message":"[browser] \"\\u001b[33mDetected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior=\\\"smooth\\\"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior\\u001b[39m\""}
-{"timestamp":"00:01:52.002","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
-{"timestamp":"00:02:00.264","source":"Browser","level":"WARN","message":"Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior=\"smooth\"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior"}
-{"timestamp":"00:02:00.270","source":"Server","level":"WARN","message":"[browser] \"\\u001b[33mDetected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior=\\\"smooth\\\"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior\\u001b[39m\""}
-{"timestamp":"00:02:16.495","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
-{"timestamp":"00:06:05.334","source":"Server","level":"LOG","message":"✓ Compiled in 19ms"}
-{"timestamp":"00:18:07.189","source":"Server","level":"LOG","message":"✓ Compiled in 13ms"}
-{"timestamp":"00:19:28.006","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
-{"timestamp":"00:20:02.149","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
-{"timestamp":"00:20:32.367","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
-{"timestamp":"00:20:55.821","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
-{"timestamp":"00:21:48.734","source":"Server","level":"LOG","message":"✓ Compiled in 19ms"}
-{"timestamp":"00:23:34.117","source":"Server","level":"LOG","message":"✓ Compiled in 17ms"}
-{"timestamp":"00:29:03.777","source":"Server","level":"LOG","message":"✓ Compiled in 18ms"}
-{"timestamp":"00:30:23.219","source":"Server","level":"LOG","message":"✓ Compiled in 13ms"}
-{"timestamp":"00:31:46.567","source":"Server","level":"LOG","message":"✓ Compiled in 15ms"}
-{"timestamp":"00:32:19.530","source":"Server","level":"LOG","message":"✓ Compiled in 23ms"}
-{"timestamp":"00:32:40.186","source":"Server","level":"LOG","message":"✓ Compiled in 12ms"}
-{"timestamp":"00:33:04.335","source":"Server","level":"LOG","message":"✓ Compiled in 19ms"}
-{"timestamp":"00:34:38.899","source":"Server","level":"LOG","message":"✓ Compiled in 16ms"}
-{"timestamp":"01:08:22.921","source":"Server","level":"LOG","message":"✓ Compiled in 28ms"}
+{"timestamp":"00:00:00.490","source":"Server","level":"LOG","message":""}
+{"timestamp":"00:00:02.563","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:00:12.778","source":"Server","level":"ERROR","message":"TypeError: fetch failed"}
+{"timestamp":"00:00:12.780","source":"Server","level":"ERROR","message":"TypeError: fetch failed"}
+{"timestamp":"00:00:12.782","source":"Server","level":"ERROR","message":"TypeError: fetch failed"}
+{"timestamp":"00:00:12.783","source":"Server","level":"ERROR","message":"TypeError: fetch failed"}
+{"timestamp":"00:00:12.784","source":"Server","level":"ERROR","message":"TypeError: fetch failed"}
+{"timestamp":"00:00:12.787","source":"Server","level":"ERROR","message":"TypeError: fetch failed"}
+{"timestamp":"00:00:12.788","source":"Server","level":"ERROR","message":"TypeError: fetch failed"}
+{"timestamp":"00:01:05.639","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:01:07.359","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:02:32.555","source":"Server","level":"LOG","message":"✓ Compiled in 10ms"}
+{"timestamp":"00:02:52.297","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"00:04:49.665","source":"Server","level":"LOG","message":"✓ Compiled in 11ms"}
+{"timestamp":"00:07:15.577","source":"Server","level":"LOG","message":"✓ Compiled in 15ms"}
+{"timestamp":"00:09:05.123","source":"Server","level":"LOG","message":"✓ Compiled in 9ms"}
+{"timestamp":"00:09:49.346","source":"Server","level":"LOG","message":"✓ Compiled in 9ms"}
+{"timestamp":"00:10:53.149","source":"Server","level":"LOG","message":"✓ Compiled in 8ms"}
+{"timestamp":"00:11:13.601","source":"Server","level":"LOG","message":"✓ Compiled in 8ms"}
+{"timestamp":"00:15:39.038","source":"Server","level":"LOG","message":"✓ Compiled in 113ms"}
+{"timestamp":"00:15:39.737","source":"Browser","level":"ERROR","message":"./app/layout.tsx:19:1\nError: Merge conflict marker encountered.\n  17 |     export const metadata:Metadata={title:'Naveen Kumar — Developer',description:'Full-st...\n  18 |     export default function RootLayout({children}:{children:React.ReactNode}){return <htm...\n> 19 | >>>>>>> ff9c1a3f (Fixed mail)\n     | ^^^^^^^\n  20 |\n\nParsing ecmascript source code failed "}
+{"timestamp":"00:15:39.737","source":"Server","level":"ERROR","message":"[browser] \"./app/layout.tsx:19:1\\nError: Merge conflict marker encountered.\\n  17 |     export const metadata:Metadata={title:'Naveen Kumar — Developer',description:'Full-st...\\n  18 |     export default function RootLayout({children}:{children:React.ReactNode}){return <htm...\\n> 19 | >>>>>>> ff9c1a3f (Fixed mail)\\n     | ^^^^^^^\\n  20 |\\n\\nParsing ecmascript source code failed\" \"\""}
+{"timestamp":"00:15:40.724","source":"Browser","level":"ERROR","message":"./app/layout.tsx:19:1\nError: Merge conflict marker encountered.\n  17 |     export const metadata:Metadata={title:'Naveen Kumar — Developer',description:'Full-st...\n  18 |     export default function RootLayout({children}:{children:React.ReactNode}){return <htm...\n> 19 | >>>>>>> ff9c1a3f (Fixed mail)\n     | ^^^^^^^\n  20 |\n\nParsing ecmascript source code failed "}
+{"timestamp":"00:15:40.725","source":"Server","level":"ERROR","message":"[browser] \"./app/layout.tsx:19:1\\nError: Merge conflict marker encountered.\\n  17 |     export const metadata:Metadata={title:'Naveen Kumar — Developer',description:'Full-st...\\n  18 |     export default function RootLayout({children}:{children:React.ReactNode}){return <htm...\\n> 19 | >>>>>>> ff9c1a3f (Fixed mail)\\n     | ^^^^^^^\\n  20 |\\n\\nParsing ecmascript source code failed\" \"\""}
+{"timestamp":"00:16:39.069","source":"Server","level":"LOG","message":"✓ Compiled in 30ms"}
